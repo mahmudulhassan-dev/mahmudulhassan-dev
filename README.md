@@ -32,7 +32,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./output/languages-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="./output/languages-light.svg" />
-    <img alt="100-Square Language Distribution Across Original Repositories" src="./output/languages-dark.svg" width="100%" />
+    <img alt="Ranked 100-Square Language Distribution Across Original Repositories" src="./output/languages-dark.svg" width="100%" />
   </picture>
 </p>
 
@@ -44,20 +44,20 @@
   </picture>
 </p>
 
-## Featured Original Projects
+## Curated AI & Infrastructure Ecosystem
 
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./output/projects-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="./output/projects-light.svg" />
-    <img alt="Featured Original Repositories Showcase" src="./output/projects-dark.svg" width="100%" />
+    <img alt="Curated AI and Infrastructure Ecosystem Repositories" src="./output/projects-dark.svg" width="100%" />
   </picture>
 </p>
 
-- **[amanaflowhosting](https://github.com/mahmudulhassan-dev/amanaflowhosting)** (`original`) — High-performance Next.js hosting & infrastructure platform optimized for AmanaFlow Cloud. · [Live](https://amanaflow.cloud)
-- **[amana-mart-master-skill](https://github.com/mahmudulhassan-dev/amana-mart-master-skill)** (`original`) — Master skill architecture & complete technical documentation for the Amana Mart ecosystem.
-- **[postiz-web](https://github.com/mahmudulhassan-dev/postiz-web)** (`original`) — AmanaFlow Postiz unified social media suite interface, pricing & PipraPay directory.
-- **[myprofile](https://github.com/mahmudulhassan-dev/myprofile)** (`original`) — Portfolio & automation showcase engineered with SEO optimization and deployment guide. · [Live](https://myprofile-one-ruddy.vercel.app)
+- **[everything-claude-code](https://github.com/mahmudulhassan-dev/everything-claude-code)** (`AI HARNESS · FORK`) — Agent harness performance optimization system with skills, memory, and security workflows. · [Docs / Live](https://ecc.tools)
+- **[antigravity-kit](https://github.com/mahmudulhassan-dev/antigravity-kit)** (`AGENT KIT · FORK`) — Modular agentic development toolkit and skill workflows for Google Antigravity. · [Docs / Live](https://antigravity-kit.unikorn.vn/docs)
+- **[hermes-agent](https://github.com/mahmudulhassan-dev/hermes-agent)** (`AI AGENT · FORK`) — Adaptive autonomous AI agent architecture built for continuous reasoning and execution. · [Docs / Live](https://hermes-agent.nousresearch.com)
+- **[hyperframes](https://github.com/mahmudulhassan-dev/hyperframes)** (`VIDEO ENGINE · FORK`) — Write HTML and render programmatic video compositions built for AI coding agents.
 
 ## BARAKAH ECOSYSTEM
 

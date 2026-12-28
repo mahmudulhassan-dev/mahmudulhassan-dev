@@ -1,24 +1,24 @@
 {
-  "fetchedAt": "2026-12-28T11:00:26.805Z",
+  "fetchedAt": "2026-12-28T20:20:43.969Z",
   "username": "mahmudulhassan-dev",
   "source": "graphql",
   "avatarUrl": "https://avatars.githubusercontent.com/u/131234728?u=f8bd45a37f8a8331350e105a2c2aaba9b27bfadc&v=4",
   "followers": 18,
-  "following": 114,
+  "following": 115,
   "publicRepos": 66,
   "originalRepos": 14,
   "forkRepos": 52,
   "totalStars": 5,
   "totalForks": 0,
-  "totalContributions": 155,
-  "totalCommits": 94,
+  "totalContributions": 160,
+  "totalCommits": 99,
   "totalPullRequests": 0,
   "totalIssues": 1,
   "restrictedContributions": 0,
   "longestStreak": 3,
-  "currentStreak": 0,
+  "currentStreak": 1,
   "calendarStart": "2025-12-28",
-  "calendarEnd": "2026-12-28",
+  "calendarEnd": "2026-12-29",
   "weeks": [
     [
       {
@@ -1952,6 +1952,11 @@
       },
       {
         "date": "2026-12-28",
+        "count": 5,
+        "level": 1
+      },
+      {
+        "date": "2026-12-29",
         "count": 0,
         "level": 0
       }
@@ -1962,28 +1967,28 @@
       "name": "JavaScript",
       "color": "#f1e05a",
       "bytes": 1903721,
-      "percentage": 32.8,
-      "squares": 33
+      "percentage": 32.2,
+      "squares": 32
     },
     {
       "name": "TypeScript",
       "color": "#3178c6",
-      "bytes": 1605622,
-      "percentage": 27.6,
-      "squares": 27
+      "bytes": 1717753,
+      "percentage": 29,
+      "squares": 29
     },
     {
       "name": "HTML",
       "color": "#e34c26",
       "bytes": 1550843,
-      "percentage": 26.7,
-      "squares": 27
+      "percentage": 26.2,
+      "squares": 26
     },
     {
       "name": "MDX",
       "color": "#fcb32c",
       "bytes": 588240,
-      "percentage": 10.1,
+      "percentage": 9.9,
       "squares": 10
     },
     {
@@ -1994,14 +1999,37 @@
       "squares": 1
     },
     {
+      "name": "Go",
+      "color": "#00ADD8",
+      "bytes": 30035,
+      "percentage": 0.5,
+      "squares": 1
+    },
+    {
+      "name": "CSS",
+      "color": "#663399",
+      "bytes": 28293,
+      "percentage": 0.5,
+      "squares": 0
+    },
+    {
       "name": "Other",
       "color": "#8B949E",
-      "bytes": 122095,
-      "percentage": 2.1,
-      "squares": 2
+      "bytes": 63767,
+      "percentage": 1.1,
+      "squares": 1
     }
   ],
   "repositories": [
+    {
+      "name": "mahmudulhassan-dev",
+      "isFork": false,
+      "stargazerCount": 0,
+      "forkCount": 0,
+      "primaryLanguage": "TypeScript",
+      "description": null,
+      "url": "https://github.com/mahmudulhassan-dev/mahmudulhassan-dev"
+    },
     {
       "name": "last30days-skill",
       "isFork": true,
@@ -2469,15 +2497,6 @@
       "primaryLanguage": "Go",
       "description": "MinIO is a high-performance, S3 compatible object store, open sourced under GNU AGPLv3 license.",
       "url": "https://github.com/mahmudulhassan-dev/minio"
-    },
-    {
-      "name": "mahmudulhassan-dev",
-      "isFork": false,
-      "stargazerCount": 0,
-      "forkCount": 0,
-      "primaryLanguage": null,
-      "description": null,
-      "url": "https://github.com/mahmudulhassan-dev/mahmudulhassan-dev"
     },
     {
       "name": "hermes-agent",

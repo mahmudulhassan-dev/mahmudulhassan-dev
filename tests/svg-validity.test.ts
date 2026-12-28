@@ -20,6 +20,7 @@ describe('svg-builder and validation', () => {
     const optimized = optimizeSvg(raw);
     expect(() => assertValidSvg(optimized)).not.toThrow();
     expect(optimized).toContain('prefers-reduced-motion');
+    expect(optimized).not.toMatch(/transform:\s*none/i);
     expect(optimized).toContain('Test &amp; Card');
     expect(optimized).not.toMatch(/<script/i);
   });

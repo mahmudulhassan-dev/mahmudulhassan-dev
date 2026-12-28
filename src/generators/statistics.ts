@@ -62,8 +62,11 @@ export function generateStatisticsSvg(theme: ThemePalette, snapshot: GitHubSnaps
       value:
         snapshot.restrictedContributions && snapshot.restrictedContributions > 0
           ? formatNumber(snapshot.restrictedContributions)
-          : 'Not exposed',
-      sub: 'Public API scope only',
+          : 'Private Scope',
+      sub:
+        snapshot.restrictedContributions && snapshot.restrictedContributions > 0
+          ? 'Included via profile telemetry'
+          : 'Opt-in via GH_PROFILE_TOKEN',
       accent: theme.accentViolet,
     },
   ];
@@ -76,19 +79,21 @@ export function generateStatisticsSvg(theme: ThemePalette, snapshot: GitHubSnaps
       const y = startY + row * (tileH + gapY);
       const delay = (idx * 0.1).toFixed(2);
       return `
-      <g transform="translate(${x}, ${y})" class="anim-reveal" style="animation-delay: ${delay}s">
-        <rect width="${tileW}" height="${tileH}" rx="8" fill="${theme.surface}" stroke="${theme.border}" stroke-width="1"/>
-        <rect x="0" y="10" width="3" height="${tileH - 20}" rx="1.5" fill="${tile.accent}"/>
-        <text x="14" y="21" class="mono" font-size="10" font-weight="600" fill="${theme.textMuted}">${escapeXml(tile.label)}</text>
-        <text x="14" y="44" class="mono" font-size="19" font-weight="700" fill="${theme.textPrimary}">${escapeXml(tile.value)}</text>
-        <text x="14" y="59" class="mono" font-size="9.5" fill="${theme.textMuted}">${escapeXml(tile.sub)}</text>
+      <g transform="translate(${x}, ${y})">
+        <g class="anim-reveal" style="animation-delay: ${delay}s">
+          <rect width="${tileW}" height="${tileH}" rx="8" fill="${theme.surface}" stroke="${theme.border}" stroke-width="1"/>
+          <rect x="0" y="10" width="3" height="${tileH - 20}" rx="1.5" fill="${tile.accent}"/>
+          <text x="14" y="21" class="mono" font-size="10" font-weight="600" fill="${theme.textMuted}">${escapeXml(tile.label)}</text>
+          <text x="14" y="44" class="mono" font-size="19" font-weight="700" fill="${theme.textPrimary}">${escapeXml(tile.value)}</text>
+          <text x="14" y="59" class="mono" font-size="9.5" fill="${theme.textMuted}">${escapeXml(tile.sub)}</text>
+        </g>
       </g>`;
     })
     .join('\n');
 
   const styles = `
     @keyframes statIn {
-      0% { opacity: 0.25; }
+      0% { opacity: 0.55; }
       20%, 100% { opacity: 1; }
     }
     .anim-reveal { animation: statIn 5s ease-out infinite; }

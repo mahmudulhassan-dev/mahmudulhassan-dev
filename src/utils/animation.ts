@@ -18,7 +18,6 @@ export const REDUCED_MOTION_CSS = `
   }
   .anim-reveal, .anim-commit, .anim-pixel, .anim-bar {
     opacity: 1 !important;
-    transform: none !important;
   }
 }
 `.trim();

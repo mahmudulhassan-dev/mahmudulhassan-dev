@@ -26,8 +26,8 @@ export function renderProfileReadme(
 
   const projectLinks = projects
     .map((p) => {
-      const home = p.homepage ? ` · [Live](${p.homepage})` : '';
-      return `- **[${p.title}](${p.url})** (\`${p.originType}\`) — ${p.description}${home}`;
+      const home = p.homepage ? ` · [Docs / Live](${p.homepage})` : '';
+      return `- **[${p.title}](${p.url})** (\`${p.badgeLabel}\`) — ${p.description}${home}`;
     })
     .join('\n');
 
@@ -47,13 +47,13 @@ ${pictureBlock('about', 'Terminal Git Log Timeline')}
 
 ${pictureBlock('statistics', 'GitHub Live Public Statistics')}
 
-${pictureBlock('languages', '100-Square Language Distribution Across Original Repositories')}
+${pictureBlock('languages', 'Ranked 100-Square Language Distribution Across Original Repositories')}
 
 ${pictureBlock('contributions', '52-Week Contribution Calendar and Streak')}
 
-## Featured Original Projects
+## Curated AI & Infrastructure Ecosystem
 
-${pictureBlock('projects', 'Featured Original Repositories Showcase')}
+${pictureBlock('projects', 'Curated AI and Infrastructure Ecosystem Repositories')}
 
 ${projectLinks}
 

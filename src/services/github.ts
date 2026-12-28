@@ -312,7 +312,7 @@ async function queryGraphQL(username: string, token: string): Promise<GitHubSnap
   const repoSummary = aggregateRepoMetrics(repoInputs);
   const languages = calculateLanguageBreakdown(repoInputs, {
     includeForks: false,
-    maxLanguages: 6,
+    maxLanguages: 8,
   });
 
   const repositories: RepoMetadata[] = u.repositories.nodes.map((node) => ({

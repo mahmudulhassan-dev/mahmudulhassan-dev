@@ -92,7 +92,12 @@ describe('section SVG generators', () => {
       for (const svg of svgs) {
         assertValidSvg(svg);
         expect(svg).toContain('prefers-reduced-motion');
+        expect(svg).not.toMatch(/transform:\s*none/i);
       }
+
+      const langSvg = generateLanguagesSvg(theme, mockSnapshot);
+      expect(langSvg).toContain('#1');
+      expect(langSvg).toContain('#2');
     }
   });
 });
