@@ -1,0 +1,29 @@
+{
+  "name": "mahmudulhassan-dev-profile",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Animated SVG engineering profile generator and automation engine for @mahmudulhassan-dev",
+  "type": "module",
+  "scripts": {
+    "generate": "tsx scripts/generate.ts",
+    "validate": "tsx scripts/validate-readme.ts",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "dependencies": {
+    "sharp": "^0.34.1",
+    "simple-icons": "^14.12.0",
+    "svgo": "^3.3.2",
+    "zod": "^3.24.2"
+  },
+  "devDependencies": {
+    "@types/node": "^22.13.10",
+    "tsx": "^4.19.3",
+    "typescript": "^5.8.2",
+    "vitest": "^3.1.1"
+  }
+}
