@@ -18,7 +18,7 @@ export function generateAboutSvg(theme: ThemePalette, profile: ProfileConfig): s
     .map((line, index) => {
       const y = startY + index * lineHeight;
       const hash = COMMIT_HASHES[index % COMMIT_HASHES.length];
-      const delay = (index * 0.32).toFixed(2);
+      const delay = (index * 0.28).toFixed(2);
       const isHead = index === 0;
       const markerColor = isHead ? theme.accentCyan : theme.accentGreen;
 
@@ -39,16 +39,16 @@ export function generateAboutSvg(theme: ThemePalette, profile: ProfileConfig): s
 
   const styles = `
     @keyframes commitReveal {
-      0% { opacity: 0; transform: translateX(-8px); }
-      15% { opacity: 1; transform: translateX(0); }
-      88% { opacity: 1; transform: translateX(0); }
-      100% { opacity: 0.35; transform: translateX(0); }
+      0% { opacity: 0.45; }
+      16% { opacity: 1; }
+      88% { opacity: 1; }
+      100% { opacity: 0.45; }
     }
     @keyframes blinkCursor {
       0%, 49% { opacity: 1; }
-      50%, 100% { opacity: 0; }
+      50%, 100% { opacity: 0.2; }
     }
-    .anim-commit { opacity: 0; animation: commitReveal 8s ease-out infinite; }
+    .anim-commit { opacity: 0.72; animation: commitReveal 8s ease-out infinite; }
     .cursor { animation: blinkCursor 1.1s steps(1) infinite; }
   `;
 

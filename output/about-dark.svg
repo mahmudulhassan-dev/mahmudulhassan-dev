@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="278" aria-label="About Mahmudul Hassan — Git Log Timeline" viewBox="0 0 880 278"><title>About Mahmudul Hassan — Git Log Timeline</title><desc>Building software and digital products; Exploring AI-assisted development and coding agents; Developing resilient cloud infrastructure; Creating business automation systems; Architecting scalable full-stack applications; Bridging modern engineering with Barakah Ecosystem</desc><defs><pattern id="bg-grid" width="20" height="20" patternUnits="userSpaceOnUse"><path fill="none" stroke="#21262D" stroke-width=".6" d="M20 0H0v20" opacity=".45"/></pattern></defs><style><![CDATA[
+.mono { font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+    
+    @keyframes commitReveal {
+      0% { opacity: 0.45; }
+      16% { opacity: 1; }
+      88% { opacity: 1; }
+      100% { opacity: 0.45; }
+    }
+    @keyframes blinkCursor {
+      0%, 49% { opacity: 1; }
+      50%, 100% { opacity: 0.2; }
+    }
+    .anim-commit { opacity: 0.72; animation: commitReveal 8s ease-out infinite; }
+    .cursor { animation: blinkCursor 1.1s steps(1) infinite; }
+  
+    @media (prefers-reduced-motion: reduce) {
+  * {
+    animation: none !important;
+    transition: none !important;
+  }
+  .anim-reveal, .anim-commit, .anim-pixel, .anim-bar {
+    opacity: 1 !important;
+    transform: none !important;
+  }
+}
+  ]]></style><rect width="880" height="278" fill="#0D1117" stroke="#21262D" rx="12"/><rect width="880" height="278" fill="url(#bg-grid)" opacity=".5" rx="12"/><rect width="840" height="32" x="20" y="16" fill="#0B0F19" stroke="#21262D" rx="8"/><circle cx="38" cy="32" r="5" fill="#EF4444"/><circle cx="54" cy="32" r="5" fill="#F59E0B"/><circle cx="70" cy="32" r="5" fill="#10B981"/><text x="92" y="36" fill="#8B949E" class="mono" font-size="12">~/mahmudulhassan-dev — </text><text x="256" y="36" fill="#38BDF8" class="mono" font-size="12" font-weight="700">$ git log --oneline</text><path fill="#38BDF8" d="M404 25h7v13h-7z" class="cursor"/><path stroke="#21262D" stroke-width="2" d="M46 78v140"/><g class="anim-commit" style="animation-delay:0.00s"><rect width="10" height="10" x="41" y="73" fill="#38BDF8" stroke="#0D1117" stroke-width="1.5" rx="2"/><text x="70" y="82" fill="#A78BFA" class="mono" font-size="12">a9f3c1e</text><rect width="84" height="16" x="132" y="71" fill="#131A29" stroke="#38BDF8" stroke-width=".8" rx="4"/><text x="140" y="82" fill="#38BDF8" class="mono" font-size="10">HEAD -&gt; main</text><text x="228" y="82" fill="#E6EDF3" class="mono" font-size="12.5">Building software and digital products</text></g><g class="anim-commit" style="animation-delay:0.28s"><rect width="10" height="10" x="41" y="101" fill="#39D353" stroke="#0D1117" stroke-width="1.5" rx="2"/><text x="70" y="110" fill="#A78BFA" class="mono" font-size="12">d42b80f</text><text x="132" y="110" fill="#C9D1D9" class="mono" font-size="12.5">Exploring AI-assisted development and coding agents</text></g><g class="anim-commit" style="animation-delay:0.56s"><rect width="10" height="10" x="41" y="129" fill="#39D353" stroke="#0D1117" stroke-width="1.5" rx="2"/><text x="70" y="138" fill="#A78BFA" class="mono" font-size="12">e71a09c</text><text x="132" y="138" fill="#C9D1D9" class="mono" font-size="12.5">Developing resilient cloud infrastructure</text></g><g class="anim-commit" style="animation-delay:0.84s"><rect width="10" height="10" x="41" y="157" fill="#39D353" stroke="#0D1117" stroke-width="1.5" rx="2"/><text x="70" y="166" fill="#A78BFA" class="mono" font-size="12">f04d55b</text><text x="132" y="166" fill="#C9D1D9" class="mono" font-size="12.5">Creating business automation systems</text></g><g class="anim-commit" style="animation-delay:1.12s"><rect width="10" height="10" x="41" y="185" fill="#39D353" stroke="#0D1117" stroke-width="1.5" rx="2"/><text x="70" y="194" fill="#A78BFA" class="mono" font-size="12">c19e72a</text><text x="132" y="194" fill="#C9D1D9" class="mono" font-size="12.5">Architecting scalable full-stack applications</text></g><g class="anim-commit" style="animation-delay:1.40s"><rect width="10" height="10" x="41" y="213" fill="#39D353" stroke="#0D1117" stroke-width="1.5" rx="2"/><text x="70" y="222" fill="#A78BFA" class="mono" font-size="12">b68a31d</text><text x="132" y="222" fill="#C9D1D9" class="mono" font-size="12.5">Bridging modern engineering with Barakah Ecosystem</text></g></svg>

@@ -13,11 +13,11 @@ export function generateHeaderSvg(
   avatarGrid: AvatarPixel[][],
 ): string {
   const width = 880;
-  const height = 264;
+  const height = 274;
 
   // 40x40 pixel avatar (4px cell + 1px gap = 200x200)
   const avatarX = 28;
-  const avatarY = 32;
+  const avatarY = 36;
   const aStep = 5;
   const aSize = 4;
 
@@ -26,114 +26,117 @@ export function generateHeaderSvg(
     const row = avatarGrid[r];
     for (let c = 0; c < row.length; c++) {
       const px = row[c];
+      if (px.isBackground) continue;
       const x = avatarX + c * aStep;
       const y = avatarY + r * aStep;
-      if (px.isBackground) {
-        avatarRects.push(
-          `<rect x="${x}" y="${y}" width="${aSize}" height="${aSize}" rx="1" fill="${theme.gridEmpty}" opacity="0.55"/>`,
-        );
-      } else {
-        const bucket = (r + c) % 10;
-        const fill =
-          theme.mode === 'dark'
-            ? mixHex(px.hex, theme.accentCyan, 0.08)
-            : mixHex(px.hex, theme.accentBlue, 0.05);
-        avatarRects.push(
-          `<rect x="${x}" y="${y}" width="${aSize}" height="${aSize}" rx="1" fill="${fill}" class="anim-pixel px-d${bucket}"/>`,
-        );
-      }
+      const bucket = (r + c) % 10;
+      const fill =
+        theme.mode === 'dark'
+          ? mixHex(px.hex, theme.accentCyan, 0.08)
+          : mixHex(px.hex, theme.accentBlue, 0.05);
+      avatarRects.push(
+        `<rect x="${x}" y="${y}" width="${aSize}" height="${aSize}" rx="1" fill="${fill}" class="anim-pixel px-d${bucket}"/>`,
+      );
     }
   }
 
-  // Pixel title: MAHMUDUL HASSAN (89 cols x 7 rows -> 6px step = 534px wide)
+  // Pixel title: MAHMUDUL HASSAN (94 cols x 11 rows -> 6px step = 564px wide)
   const titleCols = 94;
   const titleRows = 11;
   const titleX = 256;
-  const titleY = 64;
+  const titleY = 62;
   const pStep = 6;
   const pSize = 5;
 
   const titlePoints = textToPixelPoints(profile.pixelTitle, 1, 2);
   const pointSet = new Set(titlePoints.map((p) => `${p.x}:${p.y}`));
   const noise = generateGridNoise({ cols: titleCols, rows: titleRows, density: 0.14, seed: 2026 });
-  const noiseMap = new Map(noise.map((n) => [`${n.col}:${n.row}`, n.level]));
 
   const titleCells: string[] = [];
-  for (let row = 0; row < titleRows; row++) {
-    for (let col = 0; col < titleCols; col++) {
-      const x = titleX + col * pStep;
-      const y = titleY + row * pStep;
-      const key = `${col}:${row}`;
-      if (pointSet.has(key)) {
-        const ratio = col / titleCols;
-        const fill = mixHex(theme.accentCyan, theme.accentBlue, ratio);
-        const bucket = Math.min(11, Math.floor((col / titleCols) * 12));
-        titleCells.push(
-          `<rect x="${x}" y="${y}" width="${pSize}" height="${pSize}" rx="1" fill="${fill}" class="anim-pixel px-d${bucket}"/>`,
-        );
-      } else {
-        const noiseLevel = noiseMap.get(key);
-        if (noiseLevel) {
-          titleCells.push(
-            `<rect x="${x}" y="${y}" width="${pSize}" height="${pSize}" rx="1" fill="${theme.contribLevels[noiseLevel]}" opacity="0.28" class="anim-noise"/>`,
-          );
-        } else {
-          titleCells.push(
-            `<rect x="${x}" y="${y}" width="${pSize}" height="${pSize}" rx="1" fill="${theme.gridEmpty}" opacity="0.45"/>`,
-          );
-        }
-      }
-    }
+  for (const n of noise) {
+    const key = `${n.col}:${n.row}`;
+    if (pointSet.has(key)) continue;
+    const x = titleX + n.col * pStep;
+    const y = titleY + n.row * pStep;
+    titleCells.push(
+      `<rect x="${x}" y="${y}" width="${pSize}" height="${pSize}" rx="1" fill="${theme.contribLevels[n.level]}" opacity="0.28" class="anim-noise"/>`,
+    );
   }
 
-  // Role chips
+  for (const pt of titlePoints) {
+    if (pt.x < 0 || pt.x >= titleCols || pt.y < 0 || pt.y >= titleRows) continue;
+    const x = titleX + pt.x * pStep;
+    const y = titleY + pt.y * pStep;
+    const ratio = pt.x / titleCols;
+    const fill = mixHex(theme.accentCyan, theme.accentBlue, ratio);
+    const bucket = Math.min(11, Math.floor((pt.x / titleCols) * 12));
+    titleCells.push(
+      `<rect x="${x}" y="${y}" width="${pSize}" height="${pSize}" rx="1" fill="${fill}" class="anim-pixel px-d${bucket}"/>`,
+    );
+  }
+
+  // Role chips wrapped cleanly across up to 2 rows
   const chips: string[] = [];
   let chipX = titleX;
-  const chipY = 204;
+  let chipY = 192;
   for (const role of profile.roles) {
-    const labelWidth = role.length * 6.4 + 18;
-    if (chipX + labelWidth > 855) break;
+    const labelWidth = Math.round(role.length * 6.2 + 16);
+    if (chipX + labelWidth > 856) {
+      chipX = titleX;
+      chipY += 28;
+    }
     chips.push(
       `<g transform="translate(${chipX}, ${chipY})">
-        <rect width="${Math.round(labelWidth)}" height="24" rx="5" fill="${theme.surfaceElevated}" stroke="${theme.border}" stroke-width="1"/>
-        <text x="9" y="15.5" class="mono" font-size="10.5" fill="${theme.accentCyan}">${escapeXml(role)}</text>
+        <rect width="${labelWidth}" height="22" rx="5" fill="${theme.surfaceElevated}" stroke="${theme.border}" stroke-width="1"/>
+        <text x="8" y="14.5" class="mono" font-size="10" fill="${theme.accentCyan}">${escapeXml(role)}</text>
       </g>`,
     );
-    chipX += Math.round(labelWidth) + 8;
+    chipX += labelWidth + 7;
   }
 
   const bucketRules = Array.from({ length: 12 }, (_, i) => {
     const delay = (i * 0.08).toFixed(2);
-    return `.px-d${i} { opacity: 0; animation: pixelIlluminate 6s ease-out ${delay}s infinite; }`;
+    return `.px-d${i} { opacity: 0.78; animation: pixelIlluminate 6s ease-out ${delay}s infinite; }`;
   }).join('\n');
 
   const styles = `
     @keyframes pixelIlluminate {
-      0% { opacity: 0.12; }
-      15% { opacity: 1; }
-      85% { opacity: 1; }
-      95% { opacity: 0.25; }
-      100% { opacity: 0.12; }
+      0% { opacity: 0.45; }
+      14% { opacity: 1; }
+      86% { opacity: 1; }
+      95% { opacity: 0.55; }
+      100% { opacity: 0.45; }
     }
     @keyframes pulseNoise {
-      0%, 100% { opacity: 0.15; }
-      50% { opacity: 0.42; }
+      0%, 100% { opacity: 0.18; }
+      50% { opacity: 0.45; }
     }
     .anim-noise { animation: pulseNoise 4s ease-in-out infinite; }
     ${bucketRules}
   `;
 
+  const defs = `
+    <pattern id="avatar-bg-cells" x="${avatarX}" y="${avatarY}" width="${aStep}" height="${aStep}" patternUnits="userSpaceOnUse">
+      <rect width="${aSize}" height="${aSize}" rx="1" fill="${theme.gridEmpty}" opacity="0.55"/>
+    </pattern>
+    <pattern id="title-bg-cells" x="${titleX}" y="${titleY}" width="${pStep}" height="${pStep}" patternUnits="userSpaceOnUse">
+      <rect width="${pSize}" height="${pSize}" rx="1" fill="${theme.gridEmpty}" opacity="0.45"/>
+    </pattern>
+  `;
+
   const body = `
-    <rect x="24" y="28" width="208" height="208" rx="10" fill="${theme.surface}" stroke="${theme.border}" stroke-width="1"/>
+    <rect x="24" y="32" width="208" height="208" rx="10" fill="${theme.surface}" stroke="${theme.border}" stroke-width="1"/>
+    <rect x="${avatarX}" y="${avatarY}" width="${40 * aStep - 1}" height="${40 * aStep - 1}" fill="url(#avatar-bg-cells)"/>
     ${avatarRects.join('')}
-    <g transform="translate(${titleX}, 30)">
+    <g transform="translate(${titleX}, 28)">
       <rect width="318" height="24" rx="12" fill="${theme.surface}" stroke="${theme.border}" stroke-width="1"/>
       <circle cx="14" cy="12" r="4" fill="${theme.accentGreen}"/>
       <text x="26" y="15.5" class="mono" font-size="11" font-weight="600" fill="${theme.textSecondary}">${escapeXml(profile.username)} · ENGINEERING IDENTITY</text>
     </g>
+    <rect x="${titleX}" y="${titleY}" width="${titleCols * pStep - 1}" height="${titleRows * pStep - 1}" fill="url(#title-bg-cells)"/>
     ${titleCells.join('')}
-    <text x="${titleX}" y="154" class="mono" font-size="12.5" font-weight="600" fill="${theme.textPrimary}">${escapeXml(profile.subtitle)}</text>
-    <text x="${titleX}" y="179" class="sans" font-size="12.5" fill="${theme.textMuted}">${escapeXml(profile.intro)}</text>
+    <text x="${titleX}" y="150" class="mono" font-size="12.5" font-weight="600" fill="${theme.textPrimary}">${escapeXml(profile.subtitle)}</text>
+    <text x="${titleX}" y="174" class="sans" font-size="12.5" fill="${theme.textMuted}">${escapeXml(profile.intro)}</text>
     ${chips.join('')}
   `;
 
@@ -143,6 +146,7 @@ export function generateHeaderSvg(
     title: `${profile.displayName} — Animated Pixel Engineering Identity`,
     desc: `${profile.subtitle}. ${profile.intro}`,
     theme,
+    defs,
     styles,
     body,
   });
