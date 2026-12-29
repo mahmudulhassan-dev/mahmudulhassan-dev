@@ -1,10 +1,10 @@
 {
-  "fetchedAt": "2026-12-28T20:20:43.969Z",
+  "fetchedAt": "2026-12-29T05:18:54.494Z",
   "username": "mahmudulhassan-dev",
-  "source": "graphql",
-  "avatarUrl": "https://avatars.githubusercontent.com/u/131234728?u=f8bd45a37f8a8331350e105a2c2aaba9b27bfadc&v=4",
+  "source": "rest",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/131234728?v=4",
   "followers": 18,
-  "following": 115,
+  "following": 134,
   "publicRepos": 66,
   "originalRepos": 14,
   "forkRepos": 52,
@@ -1964,59 +1964,38 @@
   ],
   "languages": [
     {
-      "name": "JavaScript",
-      "color": "#f1e05a",
-      "bytes": 1903721,
-      "percentage": 32.2,
-      "squares": 32
-    },
-    {
       "name": "TypeScript",
-      "color": "#3178c6",
-      "bytes": 1717753,
-      "percentage": 29,
-      "squares": 29
+      "color": "#38BDF8",
+      "bytes": 15843,
+      "percentage": 56.4,
+      "squares": 56
     },
     {
       "name": "HTML",
-      "color": "#e34c26",
-      "bytes": 1550843,
-      "percentage": 26.2,
-      "squares": 26
+      "color": "#38BDF8",
+      "bytes": 5579,
+      "percentage": 19.9,
+      "squares": 20
+    },
+    {
+      "name": "JavaScript",
+      "color": "#38BDF8",
+      "bytes": 4915,
+      "percentage": 17.5,
+      "squares": 18
     },
     {
       "name": "MDX",
-      "color": "#fcb32c",
-      "bytes": 588240,
-      "percentage": 9.9,
-      "squares": 10
+      "color": "#38BDF8",
+      "bytes": 1516,
+      "percentage": 5.4,
+      "squares": 5
     },
     {
       "name": "Dart",
-      "color": "#00B4AB",
-      "bytes": 38676,
-      "percentage": 0.7,
-      "squares": 1
-    },
-    {
-      "name": "Go",
-      "color": "#00ADD8",
-      "bytes": 30035,
-      "percentage": 0.5,
-      "squares": 1
-    },
-    {
-      "name": "CSS",
-      "color": "#663399",
-      "bytes": 28293,
-      "percentage": 0.5,
-      "squares": 0
-    },
-    {
-      "name": "Other",
-      "color": "#8B949E",
-      "bytes": 63767,
-      "percentage": 1.1,
+      "color": "#38BDF8",
+      "bytes": 234,
+      "percentage": 0.8,
       "squares": 1
     }
   ],
@@ -2035,7 +2014,7 @@
       "isFork": true,
       "stargazerCount": 0,
       "forkCount": 0,
-      "primaryLanguage": "Python",
+      "primaryLanguage": null,
       "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
       "url": "https://github.com/mahmudulhassan-dev/last30days-skill"
     },
@@ -2044,7 +2023,7 @@
       "isFork": true,
       "stargazerCount": 0,
       "forkCount": 0,
-      "primaryLanguage": "JavaScript",
+      "primaryLanguage": null,
       "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
       "url": "https://github.com/mahmudulhassan-dev/security-audit-skill"
     },
@@ -2053,7 +2032,7 @@
       "isFork": true,
       "stargazerCount": 0,
       "forkCount": 0,
-      "primaryLanguage": "Rust",
+      "primaryLanguage": null,
       "description": "A small, fast container runtime for macOS, Windows and Linux with free Ngrok alternative",
       "url": "https://github.com/mahmudulhassan-dev/kiri"
     },
@@ -2062,7 +2041,7 @@
       "isFork": true,
       "stargazerCount": 0,
       "forkCount": 0,
-      "primaryLanguage": "TypeScript",
+      "primaryLanguage": null,
       "description": "Skills for Design Engineers",
       "url": "https://github.com/mahmudulhassan-dev/ui-skills"
     },
@@ -2071,7 +2050,7 @@
       "isFork": true,
       "stargazerCount": 0,
       "forkCount": 0,
-      "primaryLanguage": "Shell",
+      "primaryLanguage": null,
       "description": "Skills for Real Engineers. Straight from my .agents directory.",
       "url": "https://github.com/mahmudulhassan-dev/skills"
     },
@@ -2080,7 +2059,7 @@
       "isFork": true,
       "stargazerCount": 0,
       "forkCount": 0,
-      "primaryLanguage": "TypeScript",
+      "primaryLanguage": null,
       "description": "The world's most flexible commerce platform for agents and developers",
       "url": "https://github.com/mahmudulhassan-dev/medusa"
     },
@@ -2089,7 +2068,7 @@
       "isFork": true,
       "stargazerCount": 0,
       "forkCount": 0,
-      "primaryLanguage": "JavaScript",
+      "primaryLanguage": null,
       "description": "Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages",
       "url": "https://github.com/mahmudulhassan-dev/taste-skill"
     },
@@ -2098,7 +2077,7 @@
       "isFork": true,
       "stargazerCount": 0,
       "forkCount": 0,
-      "primaryLanguage": "JavaScript",
+      "primaryLanguage": null,
       "description": "Production-grade engineering skills for AI coding agents.",
       "url": "https://github.com/mahmudulhassan-dev/agent-skills"
     },
@@ -2107,7 +2086,7 @@
       "isFork": true,
       "stargazerCount": 0,
       "forkCount": 0,
-      "primaryLanguage": "C++",
+      "primaryLanguage": null,
       "description": "ClickHouse® is a real-time analytics database management system",
       "url": "https://github.com/mahmudulhassan-dev/ClickHouse"
     },
@@ -2116,7 +2095,7 @@
       "isFork": true,
       "stargazerCount": 0,
       "forkCount": 0,
-      "primaryLanguage": "JavaScript",
+      "primaryLanguage": null,
       "description": "Voice-to-text dictation app with local (Nvidia Parakeet/Whisper) and cloud models (BYOK). Privacy-first and available cross-platform.",
       "url": "https://github.com/mahmudulhassan-dev/openwhispr"
     },
@@ -2134,7 +2113,7 @@
       "isFork": true,
       "stargazerCount": 0,
       "forkCount": 0,
-      "primaryLanguage": "Python",
+      "primaryLanguage": null,
       "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
       "url": "https://github.com/mahmudulhassan-dev/ui-ux-pro-max-skill"
     },
@@ -2143,7 +2122,7 @@
       "isFork": true,
       "stargazerCount": 0,
       "forkCount": 0,
-      "primaryLanguage": "Lua",
+      "primaryLanguage": null,
       "description": "🦍 The API and AI Gateway",
       "url": "https://github.com/mahmudulhassan-dev/kong"
     },
@@ -2152,7 +2131,7 @@
       "isFork": true,
       "stargazerCount": 0,
       "forkCount": 0,
-      "primaryLanguage": "TypeScript",
+      "primaryLanguage": null,
       "description": "Reverse engineer anything with agents, from app behavior down to native binaries.",
       "url": "https://github.com/mahmudulhassan-dev/rea"
     },
@@ -2161,7 +2140,7 @@
       "isFork": true,
       "stargazerCount": 0,
       "forkCount": 0,
-      "primaryLanguage": "TypeScript",
+      "primaryLanguage": null,
       "description": "Write HTML. Render video. Built for agents.",
       "url": "https://github.com/mahmudulhassan-dev/hyperframes"
     },
@@ -2170,7 +2149,7 @@
       "isFork": true,
       "stargazerCount": 0,
       "forkCount": 0,
-      "primaryLanguage": "TypeScript",
+      "primaryLanguage": null,
       "description": "Your Friendly Open-Source Gen-AI Platform",
       "url": "https://github.com/mahmudulhassan-dev/pollinations"
     },
@@ -2197,7 +2176,7 @@
       "isFork": true,
       "stargazerCount": 0,
       "forkCount": 0,
-      "primaryLanguage": "TypeScript",
+      "primaryLanguage": null,
       "description": "🎥      Make videos programmatically with React",
       "url": "https://github.com/mahmudulhassan-dev/remotion"
     },
@@ -2215,7 +2194,7 @@
       "isFork": true,
       "stargazerCount": 1,
       "forkCount": 0,
-      "primaryLanguage": "Python",
+      "primaryLanguage": null,
       "description": "A collective list of free APIs",
       "url": "https://github.com/mahmudulhassan-dev/public-apis"
     },
@@ -2224,7 +2203,7 @@
       "isFork": true,
       "stargazerCount": 0,
       "forkCount": 0,
-      "primaryLanguage": "TypeScript",
+      "primaryLanguage": null,
       "description": "Open source alternative to Semrush and Ahrefs",
       "url": "https://github.com/mahmudulhassan-dev/open-seo"
     },
@@ -2233,7 +2212,7 @@
       "isFork": true,
       "stargazerCount": 0,
       "forkCount": 0,
-      "primaryLanguage": "PHP",
+      "primaryLanguage": null,
       "description": "Bangla QR payment add-on for PiPaPay supporting Rocket, bKash, Nagad, CellFin, Astha, NexusPay & 30+ banks.",
       "url": "https://github.com/mahmudulhassan-dev/bangla-qr-for-piprapay-v2"
     },
@@ -2251,7 +2230,7 @@
       "isFork": true,
       "stargazerCount": 0,
       "forkCount": 0,
-      "primaryLanguage": "TypeScript",
+      "primaryLanguage": null,
       "description": "Never stop coding. Free MIT AI gateway: one endpoint, 352 providers (150+ free), 1200+ models Kimi, Claude, GPT, Gemini, GLM, DeepSeek, MiniMax. Works with Claude Code, Codex, Cursor, OpenCode, Cline & Copilot. Quota-aware auto-fallback, RTK+Caveman compression saves 15-95% tokens, MCP/A2A, Desktop/PWA. Built by 550+ contributors",
       "url": "https://github.com/mahmudulhassan-dev/OmniRoute"
     },
@@ -2260,7 +2239,7 @@
       "isFork": true,
       "stargazerCount": 0,
       "forkCount": 0,
-      "primaryLanguage": "TypeScript",
+      "primaryLanguage": null,
       "description": "Use Garry Tan's exact Claude Code setup: 23 opinionated tools that serve as CEO, Designer, Eng Manager, Release Manager, Doc Engineer, and QA",
       "url": "https://github.com/mahmudulhassan-dev/gstack"
     },
@@ -2269,7 +2248,7 @@
       "isFork": true,
       "stargazerCount": 0,
       "forkCount": 0,
-      "primaryLanguage": "TypeScript",
+      "primaryLanguage": null,
       "description": "DeepSeek Harness: Everything is a Plugin.",
       "url": "https://github.com/mahmudulhassan-dev/deepseek-harness"
     },
@@ -2287,7 +2266,7 @@
       "isFork": true,
       "stargazerCount": 0,
       "forkCount": 0,
-      "primaryLanguage": "TypeScript",
+      "primaryLanguage": null,
       "description": "Open-source ManyChat alternative, built for AI. Omnichannel marketing across WhatsApp, TikTok, Facebook, Instagram, Telegram, Zalo, Email, API, and Webchat 🤖",
       "url": "https://github.com/mahmudulhassan-dev/ChatbotX"
     },
@@ -2323,7 +2302,7 @@
       "isFork": true,
       "stargazerCount": 0,
       "forkCount": 0,
-      "primaryLanguage": "Python",
+      "primaryLanguage": null,
       "description": "Open-source AI penetration testing tool to find and fix your app’s vulnerabilities.",
       "url": "https://github.com/mahmudulhassan-dev/strix"
     },
@@ -2332,7 +2311,7 @@
       "isFork": true,
       "stargazerCount": 0,
       "forkCount": 0,
-      "primaryLanguage": "Shell",
+      "primaryLanguage": null,
       "description": "A complete AI agency at your fingertips - From frontend wizards to Reddit community ninjas, from whimsy injectors to reality checkers. Each agent is a specialized expert with personality, processes, and proven deliverables.",
       "url": "https://github.com/mahmudulhassan-dev/agency-agents"
     },
@@ -2341,7 +2320,7 @@
       "isFork": true,
       "stargazerCount": 0,
       "forkCount": 0,
-      "primaryLanguage": "Shell",
+      "primaryLanguage": null,
       "description": "An agentic skills framework & software development methodology that works.",
       "url": "https://github.com/mahmudulhassan-dev/superpowers"
     },
@@ -2350,7 +2329,7 @@
       "isFork": true,
       "stargazerCount": 0,
       "forkCount": 0,
-      "primaryLanguage": "Python",
+      "primaryLanguage": null,
       "description": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.",
       "url": "https://github.com/mahmudulhassan-dev/deer-flow"
     },
@@ -2359,7 +2338,7 @@
       "isFork": true,
       "stargazerCount": 0,
       "forkCount": 0,
-      "primaryLanguage": "TypeScript",
+      "primaryLanguage": null,
       "description": "Desktop Companion for Hermes Agent",
       "url": "https://github.com/mahmudulhassan-dev/hermes-desktop"
     },
@@ -2368,7 +2347,7 @@
       "isFork": true,
       "stargazerCount": 0,
       "forkCount": 0,
-      "primaryLanguage": "PHP",
+      "primaryLanguage": null,
       "description": "FreeScout — Free self-hosted help desk & shared mailbox (Zendesk / Help Scout alternative)",
       "url": "https://github.com/mahmudulhassan-dev/freescout"
     },
@@ -2377,7 +2356,7 @@
       "isFork": true,
       "stargazerCount": 1,
       "forkCount": 0,
-      "primaryLanguage": "Java",
+      "primaryLanguage": null,
       "description": "Apache Kafka - A distributed event streaming platform",
       "url": "https://github.com/mahmudulhassan-dev/kafka"
     },
@@ -2386,7 +2365,7 @@
       "isFork": true,
       "stargazerCount": 0,
       "forkCount": 0,
-      "primaryLanguage": "Python",
+      "primaryLanguage": null,
       "description": "🌐 Make websites accessible for AI agents. Automate tasks online with ease.",
       "url": "https://github.com/mahmudulhassan-dev/browser-use"
     },
@@ -2395,7 +2374,7 @@
       "isFork": true,
       "stargazerCount": 0,
       "forkCount": 0,
-      "primaryLanguage": "TypeScript",
+      "primaryLanguage": null,
       "description": "🔥 🔥 🔥 A Free & Self-hostable Airtable Alternative",
       "url": "https://github.com/mahmudulhassan-dev/nocodb"
     },
@@ -2404,7 +2383,7 @@
       "isFork": true,
       "stargazerCount": 0,
       "forkCount": 0,
-      "primaryLanguage": "Rust",
+      "primaryLanguage": null,
       "description": "CLI to manage emails",
       "url": "https://github.com/mahmudulhassan-dev/himalaya"
     },
@@ -2413,7 +2392,7 @@
       "isFork": true,
       "stargazerCount": 0,
       "forkCount": 0,
-      "primaryLanguage": "Rust",
+      "primaryLanguage": null,
       "description": "🚀2.3x faster than MinIO for 4KB object payloads. RustFS is an open-source, S3-compatible high-performance object storage system supporting migration and coexistence with other S3-compatible platforms such as MinIO and Ceph.",
       "url": "https://github.com/mahmudulhassan-dev/rustfs"
     },
@@ -2422,7 +2401,7 @@
       "isFork": true,
       "stargazerCount": 0,
       "forkCount": 0,
-      "primaryLanguage": "TypeScript",
+      "primaryLanguage": null,
       "description": "Appwrite® - complete cloud infrastructure for your web, mobile and AI apps. Including Auth, Databases, Storage, Functions, Messaging, Hosting, Realtime and more",
       "url": "https://github.com/mahmudulhassan-dev/appwrite"
     },
@@ -2431,7 +2410,7 @@
       "isFork": true,
       "stargazerCount": 0,
       "forkCount": 0,
-      "primaryLanguage": "TypeScript",
+      "primaryLanguage": null,
       "description": "The Postgres development platform. Supabase gives you a dedicated Postgres database to build your web, mobile, and AI applications.",
       "url": "https://github.com/mahmudulhassan-dev/supabase"
     },
@@ -2440,7 +2419,7 @@
       "isFork": true,
       "stargazerCount": 0,
       "forkCount": 0,
-      "primaryLanguage": "Go",
+      "primaryLanguage": null,
       "description": "Open Source realtime backend in 1 file",
       "url": "https://github.com/mahmudulhassan-dev/pocketbase"
     },
@@ -2449,7 +2428,7 @@
       "isFork": true,
       "stargazerCount": 0,
       "forkCount": 0,
-      "primaryLanguage": "JavaScript",
+      "primaryLanguage": null,
       "description": "List of Permanent Free LLM API  (API Keys)",
       "url": "https://github.com/mahmudulhassan-dev/awesome-free-llm-apis"
     },
@@ -2458,7 +2437,7 @@
       "isFork": true,
       "stargazerCount": 1,
       "forkCount": 0,
-      "primaryLanguage": "Clojure",
+      "primaryLanguage": null,
       "description": "The easy-to-use open source Business Intelligence and Embedded Analytics tool that lets everyone work with data :bar_chart:",
       "url": "https://github.com/mahmudulhassan-dev/metabase"
     },
@@ -2476,7 +2455,7 @@
       "isFork": true,
       "stargazerCount": 0,
       "forkCount": 0,
-      "primaryLanguage": "Java",
+      "primaryLanguage": null,
       "description": "Free and Open Source, Distributed, RESTful Search Engine",
       "url": "https://github.com/mahmudulhassan-dev/elasticsearch"
     },
@@ -2485,7 +2464,7 @@
       "isFork": true,
       "stargazerCount": 0,
       "forkCount": 0,
-      "primaryLanguage": "Rust",
+      "primaryLanguage": null,
       "description": "A lightning-fast search engine API bringing AI-powered hybrid search to your sites and applications.",
       "url": "https://github.com/mahmudulhassan-dev/meilisearch"
     },
@@ -2494,7 +2473,7 @@
       "isFork": true,
       "stargazerCount": 0,
       "forkCount": 0,
-      "primaryLanguage": "Go",
+      "primaryLanguage": null,
       "description": "MinIO is a high-performance, S3 compatible object store, open sourced under GNU AGPLv3 license.",
       "url": "https://github.com/mahmudulhassan-dev/minio"
     },
@@ -2503,7 +2482,7 @@
       "isFork": true,
       "stargazerCount": 0,
       "forkCount": 0,
-      "primaryLanguage": "Python",
+      "primaryLanguage": null,
       "description": "The agent that grows with you",
       "url": "https://github.com/mahmudulhassan-dev/hermes-agent"
     },
@@ -2512,7 +2491,7 @@
       "isFork": true,
       "stargazerCount": 0,
       "forkCount": 0,
-      "primaryLanguage": "TypeScript",
+      "primaryLanguage": null,
       "description": "Open-source orchestration for zero-human companies",
       "url": "https://github.com/mahmudulhassan-dev/paperclip"
     },
@@ -2539,7 +2518,7 @@
       "isFork": true,
       "stargazerCount": 0,
       "forkCount": 0,
-      "primaryLanguage": "TypeScript",
+      "primaryLanguage": null,
       "description": null,
       "url": "https://github.com/mahmudulhassan-dev/antigravity-kit"
     },
@@ -2557,7 +2536,7 @@
       "isFork": true,
       "stargazerCount": 0,
       "forkCount": 0,
-      "primaryLanguage": "TypeScript",
+      "primaryLanguage": null,
       "description": "Use Claude Code as the foundation for coding infrastructure, allowing you to decide how to interact with the model while enjoying updates from Anthropic.",
       "url": "https://github.com/mahmudulhassan-dev/claude-code-router"
     },
@@ -2584,7 +2563,7 @@
       "isFork": true,
       "stargazerCount": 0,
       "forkCount": 0,
-      "primaryLanguage": "C",
+      "primaryLanguage": null,
       "description": "The fastest path to AI-powered full stack observability, even for lean teams.",
       "url": "https://github.com/mahmudulhassan-dev/netdata"
     },
@@ -2602,7 +2581,7 @@
       "isFork": true,
       "stargazerCount": 0,
       "forkCount": 0,
-      "primaryLanguage": "Dart",
+      "primaryLanguage": null,
       "description": "A Flutter plugin that allows you to add an inline webview, to use a headless webview, and to open an in-app browser window.",
       "url": "https://github.com/mahmudulhassan-dev/flutter_inappwebview"
     },
