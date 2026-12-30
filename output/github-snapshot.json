@@ -1,13 +1,13 @@
 {
-  "fetchedAt": "2026-12-29T05:18:54.494Z",
+  "fetchedAt": "2026-12-30T04:12:22.153Z",
   "username": "mahmudulhassan-dev",
   "source": "rest",
   "avatarUrl": "https://avatars.githubusercontent.com/u/131234728?v=4",
   "followers": 18,
-  "following": 134,
-  "publicRepos": 66,
+  "following": 138,
+  "publicRepos": 67,
   "originalRepos": 14,
-  "forkRepos": 52,
+  "forkRepos": 53,
   "totalStars": 5,
   "totalForks": 0,
   "totalContributions": 160,
@@ -1966,7 +1966,7 @@
     {
       "name": "TypeScript",
       "color": "#38BDF8",
-      "bytes": 15843,
+      "bytes": 15845,
       "percentage": 56.4,
       "squares": 56
     },
@@ -2008,6 +2008,15 @@
       "primaryLanguage": "TypeScript",
       "description": null,
       "url": "https://github.com/mahmudulhassan-dev/mahmudulhassan-dev"
+    },
+    {
+      "name": "FlashCUA",
+      "isFork": true,
+      "stargazerCount": 0,
+      "forkCount": 0,
+      "primaryLanguage": null,
+      "description": "Real-time computer use with open-source VLMs",
+      "url": "https://github.com/mahmudulhassan-dev/FlashCUA"
     },
     {
       "name": "last30days-skill",
